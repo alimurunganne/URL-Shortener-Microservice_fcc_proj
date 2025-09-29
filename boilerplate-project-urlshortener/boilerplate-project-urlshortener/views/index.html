@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>URL Shortener | freeCodeCamp</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://cdn.freecodecamp.org/universal/favicons/favicon-16x16.png"
+    />
+    <link href="/public/style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <main>
+      <h1>URL Shortener</h1>
+
+      <form action="/api/shorturl" method="POST">
+        <label for="url_input">Enter URL to shorten:</label>
+        <input
+          id="url_input"
+          type="text"
+          name="url"
+          placeholder="https://www.example.com"
+          required
+        />
+        <input type="submit" value="Shorten URL" />
+      </form>
+
+      <div class="output" id="output"></div>
+    </main>
+
+    <footer>
+      <p>Built for <a href="https://www.freecodecamp.org/">freeCodeCamp</a></p>
+    </footer>
+  </body>
+</html>
